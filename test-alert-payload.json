@@ -1,0 +1,20 @@
+{
+  "message": "CPU usage is above 90% for the last 5 minutes",
+  "alert": "cpu_usage",
+  "info": "System CPU usage has exceeded the warning threshold of 90%. Current value is 95.2%",
+  "chart": "system.cpu",
+  "context": "system.cpu",
+  "space": "production",
+  "Rooms": {
+    "alerts": "https://app.netdata.cloud/spaces/production/rooms/alerts",
+    "overview": "https://app.netdata.cloud/spaces/production/rooms/overview"
+  },
+  "family": "cpu",
+  "class": "Error",
+  "severity": "critical",
+  "date": "2025-09-20T14:30:45.123Z",
+  "duration": "5m 30s",
+  "additional_active_critical_alerts": 2,
+  "additional_active_warning_alerts": 5,
+  "alert_url": "https://app.netdata.cloud/spaces/production/rooms/overview/alerts/cpu_usage"
+}

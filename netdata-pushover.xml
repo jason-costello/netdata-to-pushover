@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<Container version="2">
+    <Name>netdata-pushover</Name>
+    <Repository>your-dockerhub-username/netdata-pushover</Repository>
+    <Registry>https://hub.docker.com/</Registry>
+    <Network>bridge</Network>
+    <MyIP/>
+    <Shell>sh</Shell>
+    <Privileged>false</Privileged>
+    <Support>https://github.com/your-username/netdata-pushover</Support>
+    <Project>https://github.com/your-username/netdata-pushover</Project>
+    <Overview>Bridge service that receives Netdata webhook alerts and forwards them as Pushover notifications. Translates Netdata alert format into properly formatted Pushover API requests.</Overview>
+    <Category>Tools: Network:Other</Category>
+    <WebUI>http://[IP]:[PORT:8080]/health</WebUI>
+    <TemplateURL>https://raw.githubusercontent.com/your-username/netdata-pushover/main/unraid-template.xml</TemplateURL>
+    <Icon>https://raw.githubusercontent.com/your-username/netdata-pushover/main/icon.png</Icon>
+    <ExtraParams/>
+    <PostArgs/>
+    <CPUset/>
+    <DateInstalled>1234567890</DateInstalled>
+    <DonateText/>
+    <DonateLink/>
+    <Requires/>
+    <Config Name="WebUI Port" Target="8080" Default="8080" Mode="tcp" Description="Port for webhook endpoint and health check" Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+    <Config Name="Pushover App Token" Target="PUSHOVER_TOKEN" Default="" Mode="" Description="Your Pushover application token" Type="Variable" Display="always" Required="true" Mask="true"/>
+    <Config Name="Pushover User Key" Target="PUSHOVER_USER" Default="" Mode="" Description="Your Pushover user key" Type="Variable" Display="always" Required="true" Mask="true"/>
+    <Config Name="Challenge Secret" Target="CHALLENGE_SECRET" Default="" Mode="" Description="Webhook challenge secret for verification (optional)" Type="Variable" Display="always" Required="false" Mask="true"/>
+    <Config Name="Log Level" Target="LOG_LEVEL" Default="info" Mode="" Description="Logging level (debug, info, warn, error)" Type="Variable" Display="advanced" Required="false" Mask="false">info</Config>
+    <Config Name="PUID" Target="PUID" Default="1000" Mode="" Description="User ID for container process" Type="Variable" Display="advanced" Required="false" Mask="false">1000</Config>
+    <Config Name="PGID" Target="PGID" Default="1000" Mode="" Description="Group ID for container process" Type="Variable" Display="advanced" Required="false" Mask="false">1000</Config>
+</Container>
